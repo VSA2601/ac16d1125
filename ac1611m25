@@ -1,0 +1,12 @@
+<html>
+    <body>
+        <h1 id="myH"></h1>
+        <p id="myP"></p>
+        <script>
+            //myheading:
+            document.getElementById("myH").innerHTML = "JavaScriptComments";
+            //myparagraph:
+            document.getElementById("myP").innerHTML = "My first paragraph"
+        </script>
+    </body>
+</html>
